@@ -18,12 +18,24 @@ http://192.168.1.211:4022/udp/233.50.202.102:5140
 http://192.168.1.211:4022/udp/233.50.202.108:5140
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/四川卫视4K.png" group-title="4K频道",四川卫视4K
 http://192.168.1.211:4022/udp/233.50.202.109:5140
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/辽宁卫视4K.png" group-title="4K频道",辽宁卫视4K
+http://192.168.1.211:4022/udp/233.50.202.121:5140
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/贵州卫视4K.png" group-title="4K频道",贵州卫视4K
+http://192.168.1.211:4022/udp/233.50.202.120:5140
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/重庆卫视4K.png" group-title="4K频道",重庆卫视4K
+http://192.168.1.211:4022/udp/233.50.202.122:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江西卫视4K.png" group-title="4K频道",江西卫视4K
+http://192.168.1.211:4022/udp/233.50.202.123:5140
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/天津卫视4K.png" group-title="4K频道",天津卫视4K
+http://192.168.1.211:4022/udp/233.50.202.124:5140
+#EXTINF:-1 tvg-name="CCTV-4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="4K频道",CCTV-4K
+http://192.168.1.211:4022/udp/233.50.202.110:5140
+#EXTINF:-1 tvg-name="CCTV-16 4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV-16.png" group-title="4K频道",CCTV-16 4K
+http://192.168.1.211:4022/udp/233.50.201.63:5140
 #EXTINF:-1 tvg-id="苏州" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/苏州4K.png" group-title="4K频道",苏州4K
 https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 tvg-id="南国都市" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/南国都市4K.png" group-title="4K频道",南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV4K.png" group-title="4K频道",CCTV4K真4K
-http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8
 #央视高清
 #EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV1.png" group-title="央视高清",CCTV1
 http://192.168.1.211:4022/udp/233.50.201.118:5140
