@@ -215,7 +215,7 @@ http://192.168.1.211:4022/udp/233.50.200.15:5140
 http://192.168.1.211:4022/udp/233.50.200.11:5140
 #EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://myepg.org/Logo/金色学堂.png" tvg-name="金色学堂" group-title="数字频道",金色学堂
 http://192.168.1.211:4022/udp/233.50.200.122:5140
-
+#国际频道
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://myepg.org/Zhejiang_Telecom_IPTV/Logo/CGTN.png" group-title="国际频道",CGTN
 https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 tvg-id="BBC" tvg-name="BBC" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/BBCNEWS.png" group-title="国际频道",BBC
